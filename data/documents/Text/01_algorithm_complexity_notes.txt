@@ -1,0 +1,26 @@
+ALGORITHM COMPLEXITY — DSA NOTES
+
+An algorithm is a finite sequence of unambiguous steps for solving a problem. Time complexity models how operation count grows with input size n; it is not wall-clock time. Space complexity models memory growth. Auxiliary space is the extra memory used by the algorithm.
+
+Asymptotic notation:
+O(g(n)) is an upper bound; Ω(g(n)) is a lower bound; Θ(g(n)) is a tight bound.
+
+Common growth:
+O(1): array access by index.
+O(log n): binary search on sorted random-access data.
+O(n): one traversal.
+O(n log n): merge sort.
+O(n^2): two nested loops over n items.
+O(2^n): exhaustive subset enumeration.
+
+Examples:
+A loop from 0 to n-1 executes n times: Θ(n).
+Two nested loops each running n times execute n squared iterations: Θ(n^2).
+A loop that doubles i each time (1,2,4,8,...) runs Θ(log n) times.
+
+Linear search best case is O(1), when the first item matches; worst case is O(n), when the target is last or absent. Average-case analysis requires assumptions about input distribution.
+
+Practice:
+1. What is the complexity of a single loop over n elements?
+2. Why does repeatedly doubling a variable take logarithmic iterations?
+3. Distinguish time complexity and auxiliary space.

@@ -1,0 +1,21 @@
+ARRAYS, STRINGS AND ALGORITHMIC PATTERNS
+
+An array stores indexed elements. Conventional arrays provide O(1) access by index. Searching an unsorted array is O(n). Inserting or deleting at an arbitrary position is generally O(n), because elements may shift.
+
+Maximum element example:
+Input [12,5,19,7,14]. Initialize maximum=12, scan remaining values and update when a larger value appears. Result=19. Time O(n), auxiliary space O(1).
+
+Two pointers:
+Two indices move through a sequence. For a sorted pair-sum problem, start at both ends. If sum is too small, move left forward; if too large, move right backward.
+Example [1,3,4,6,8], target 10. The pair is (4,6). Time O(n), extra space O(1).
+
+Sliding window:
+Maintain a contiguous range and update its state as it moves.
+For maximum sum of length 3 in [2,1,5,1,3,2], window sums are 8,7,9,6. Maximum=9. Each element enters and leaves at most once, so O(n).
+
+Strings are character sequences. Palindrome checks often use two pointers; anagram checks often use frequency maps; longest substring without repeated characters often uses a sliding window.
+
+Questions:
+1. Why is array indexing O(1)?
+2. When does two-pointer pair-sum run in O(n)?
+3. Why is a sliding window more efficient than recomputing each window?

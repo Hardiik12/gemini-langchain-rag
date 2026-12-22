@@ -1,0 +1,20 @@
+STACKS AND QUEUES — QUICK REFERENCE
+
+A stack follows LIFO (Last In, First Out). push(x) inserts at the top; pop() removes the top; peek() inspects the top. Typical operations are O(1).
+Trace: push(10), push(20), push(30), pop() returns 30. Remaining stack: [10,20].
+Applications: recursion, function calls, undo, balanced parentheses, DFS and expression evaluation.
+
+A queue follows FIFO (First In, First Out). enqueue(x) inserts at the rear; dequeue() removes from the front. A good queue implementation supports both in O(1).
+Trace: enqueue(A), enqueue(B), enqueue(C). dequeue() returns A. Remaining queue: B,C.
+Applications: scheduling, printer queues, BFS and request buffering.
+
+A circular queue treats an array as circular. The rear index wraps to the beginning when space is available, avoiding repeated shifting after dequeue.
+
+Compare:
+Stack: LIFO; insertion and removal at top.
+Queue: FIFO; insertion at rear and removal at front.
+
+Questions:
+1. Which structure does BFS use?
+2. Which structure is suitable for balanced parentheses?
+3. If A, B and C are enqueued in that order, what is the dequeue order?
